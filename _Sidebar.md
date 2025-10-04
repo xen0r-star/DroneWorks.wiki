@@ -2,12 +2,12 @@
 
 ### [Home](https://github.com/xen0r-star/DroneWorks/wiki)
 
-- [Introduction](Introduction.md)
-- [Box Block](BoxBlock.md)
-- [Station Block](StationBlock.md)
-- [Drones](Drones.md)
-- [Using drones](Usage.md)
-- [FAQ & Tips](FAQ.md)
+- [Introduction](Introduction)
+- [Box Block](BoxBlock)
+- [Station Block](StationBlock)
+- [Drones](Drones)
+- [Using drones](Usage)
+- [FAQ & Tips](FAQ)
 
 ---
 

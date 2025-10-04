@@ -11,7 +11,7 @@ To craft a Box Block you need:
 - 1 redstone
 - 1 crafting table
 
-<img src="./images/core.png" alt="Box Block recipe" width="300"/>
+<img src="./images/boxBlock.png" alt="Box Block recipe" width="300"/>
 
 ## Interface
 
@@ -30,4 +30,4 @@ The Box Block interface is divided into two parts:
 
 ---
 
-Previous page: [Introduction](Introduction.md) | Next page: [Station Block](StationBlock.md)
+Previous page: [Introduction](Introduction) | Next page: [Station Block](StationBlock)

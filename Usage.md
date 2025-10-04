@@ -19,4 +19,4 @@ Each Station Block defines an action area with a radius of 10 blocks (square rad
 
 ---
 
-Previous page: [Drones](Drones.md) | Next page: [FAQ](FAQ.md)
+Previous page: [Drones](Drones) | Next page: [FAQ](FAQ)

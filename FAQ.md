@@ -29,4 +29,4 @@
 
 ---
 
-Previous page: [Using drones](Usage.md) | Next page: [Home](Home.md)
+Previous page: [Using drones](Usage) | Next page: [Home](Home)

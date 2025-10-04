@@ -19,7 +19,7 @@ To craft a Station Block you need:
 - 1 redstone torch
 - 5 iron ingots
 
-<img src="./images/core.png" alt="Station Block recipe" width="300"/>
+<img src="./images/station.png" alt="Station Block recipe" width="300"/>
 
 ## Interface
 
@@ -29,4 +29,4 @@ The Station Block contains an inventory of 27 slots to store resources collected
 
 ---
 
-Previous page: [Box Block](BoxBlock.md) | Next page: [Drones](Drones.md)
+Previous page: [Box Block](BoxBlock) | Next page: [Drones](Drones)

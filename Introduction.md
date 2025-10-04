@@ -15,5 +15,5 @@ This mod adds automated drones that harvest, transport, and store resources. In 
 
 ---
 
-Previous page: [Home](Home.md) | Next page: [Box Block](BoxBlock.md)
+Previous page: [Home](Home) | Next page: [Box Block](BoxBlock)
 

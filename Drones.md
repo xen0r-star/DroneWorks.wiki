@@ -29,11 +29,11 @@ red stained glass block, a torch, 1 redstone, 2 iron ingots.
 
 
 <details>
-<summary>Middle left and middle right: Thrusters (2)</summary>
+<summary>Middle left and middle right: Propellers (2)</summary>
 <div style="margin-top: 10px; margin-left: 30px; margin-right: 30px;">
 7 iron ingots, 1 redstone, 1 Wind Charge.
 
-<img src="./images/core.png" alt="Drone components" width="300"/>
+<img src="./images/propeller.png" alt="Drone components" width="300"/>
 </div>
 </details>
 
@@ -43,7 +43,7 @@ red stained glass block, a torch, 1 redstone, 2 iron ingots.
 <div style="margin-top: 10px; margin-left: 30px; margin-right: 30px;">
 5 iron ingots, 1 chest, 1 hopper, 1 observer, 1 redstone.
 
-<img src="./images/core.png" alt="Drone components" width="300"/>
+<img src="./images/casing.png" alt="Drone components" width="300"/>
 </div>
 </details>
 
@@ -86,4 +86,4 @@ On click, the items are consumed and the drone appears in the player's inventory
 
 ---
 
-Previous page: [Station Block](StationBlock.md) | Next page: [Usage](Usage.md)
+Previous page: [Station Block](StationBlock) | Next page: [Using drones](Usage)
