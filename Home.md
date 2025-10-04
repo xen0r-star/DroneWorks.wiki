@@ -1,18 +1,20 @@
-# 🛸 Drone Works Wiki
 
-Welcome to the official **Drone Works** mod wiki for Minecraft Fabric 1.21.8!
-
-**Drone Works** adds autonomous farming drones that harvest your crops: **carrots, wheat, potatoes, and beets**.  
-They are crafted via the **Box Block**, linked to a **Station**, and can be customized with Paint Bombs.
+<img src="./images/logo.png" alt="Drone Works Logo" width="800"/>
 
 ---
 
-## 🔗 Wiki Pages
+# 🛸 Drone Works Wiki
+
+Welcome to the official Drone Works mod wiki for Minecraft (Fabric) 1.21.8!
+
+The mod adds autonomous farming drones that harvest your crops: **carrots, wheat, potatoes and beetroot**. It helps automate your farming.
+
+---
+
+## 🔗 Wiki pages
 - [Introduction](Introduction.md)
-- [Blocks](Blocks.md)
-- [Drone Components](Components.md)
-- [Drone Crafting](Crafting.md)
-- [Usage](Usage.md)
-- [Customization](Customization.md)
-- [Automation](Automation.md)
+- [Box Block](BoxBlock.md)
+- [Station Block](StationBlock.md)
+- [Drones](Drones.md)
+- [Using drones](Usage.md)
 - [FAQ & Tips](FAQ.md)

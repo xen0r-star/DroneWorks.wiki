@@ -1,13 +1,19 @@
-# 🌾 Introduction
 
-**Drone Works** is a Minecraft Fabric mod designed to automate crop harvesting.  
+# Introduction
 
-Key features:  
-- Automatic harvesting within a **10-block radius**  
-- Deposits harvested items into a **Station**  
-- Compatible with **Hoppers** for full automation  
-- Drone color customization with 16 different Paint Bomb colors  
+Welcome to the DroneWorks mod documentation.
 
-The goal: **spend less time farming and more time building or exploring**.
+This mod adds automated drones that harvest, transport, and store resources. In this wiki you will find descriptions of the main blocks and items, their recipes, and how to use them.
 
-![Drone in a field](images/drone_field.png)
+## Where to start
+
+- To craft the first block of the mod: see [Box Block](BoxBlock.md).
+- To craft a drone and view the assembly interface: see [Drones](Drones.md).
+- To craft the control block: see [Station Block](StationBlock.md).
+- To learn how to use drones: see [Using drones](Usage.md).
+- For other frequently asked questions: see [FAQ](FAQ.md).
+
+---
+
+Previous page: [Home](Home.md) | Next page: [Box Block](BoxBlock.md)
+
